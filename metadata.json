@@ -1,0 +1,6 @@
+{
+  "name": "Sentiment Analyzer",
+  "description": "Analyze product reviews and social media posts to determine sentiment, emotional tones, and key topics with visual charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
